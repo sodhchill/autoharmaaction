@@ -1,6 +1,9 @@
 name: jifercraft
 
 on:
+  push:
+    branches:
+      - jifercraft
   # schedule:
   #   - cron: ""
   workflow_dispatch:
